@@ -117,7 +117,7 @@
     #form-status.error{background:#ffd9cd}
 
     /* Quick facts and reviews */
-    .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;margin:clamp(36px,5vw,56px) 0 0}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin:clamp(36px,5vw,56px) 0 0}
     .quotes{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin:28px 0 20px}
     blockquote{margin:0;padding:clamp(24px,3vw,36px);border-radius:28px;background:var(--sun);font:500 clamp(21px,2.3vw,27px)/1.35 Fredoka,Nunito,sans-serif}
 
@@ -132,7 +132,7 @@
     footer{background:var(--plum);color:var(--white);padding-block:22px;font-size:15px}
 
     @media (max-width:900px){
-      .tiles,.facts{grid-template-columns:1fr 1fr}
+      .tiles{grid-template-columns:1fr 1fr}
       .benefits{grid-template-columns:1fr 1fr}
     }
     @media (max-width:760px){
@@ -201,9 +201,7 @@
           </div>
         </div>
         <dl class="facts">
-          <div><dt>Ages</dt><dd>Birth through 13</dd></div>
           <div><dt>Small group</dt><dd>Up to 6 children</dd></div>
-          <div><dt>Languages</dt><dd>English and Somali</dd></div>
           <div><dt>Licensed in-home care</dt><dd>WA PL-85349</dd></div>
         </dl>
         <ul class="benefits">
