@@ -116,6 +116,11 @@
     #form-status.ok{background:var(--leaf)}
     #form-status.error{background:#ffd9cd}
 
+    /* Quick facts and reviews */
+    .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;margin:clamp(36px,5vw,56px) 0 0}
+    .quotes{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin:28px 0 20px}
+    blockquote{margin:0;padding:clamp(24px,3vw,36px);border-radius:28px;background:var(--sun);font:500 clamp(21px,2.3vw,27px)/1.35 Fredoka,Nunito,sans-serif}
+
     /* Contact and footer */
     .contact{background:var(--coral)}
     .contact .split{grid-template-columns:1.4fr 1fr}
@@ -127,11 +132,11 @@
     footer{background:var(--plum);color:var(--white);padding-block:22px;font-size:15px}
 
     @media (max-width:900px){
-      .tiles{grid-template-columns:1fr 1fr}
+      .tiles,.facts{grid-template-columns:1fr 1fr}
       .benefits{grid-template-columns:1fr 1fr}
     }
     @media (max-width:760px){
-      .split,.hero .wrap,.enroll .split,.contact .split,.why{grid-template-columns:1fr}
+      .split,.hero .wrap,.enroll .split,.contact .split,.why,.quotes{grid-template-columns:1fr}
       .logo-card{justify-self:start}
       .rays{width:640px;right:-240px;top:auto;bottom:-60px}
     }
@@ -140,6 +145,7 @@
       .tiles{gap:12px}
       .tiles h3{font-size:18px}
       .tiles svg{width:72px;height:72px}
+      .facts dd{font-size:20px}
       .benefits,form{grid-template-columns:1fr}
       form .half{grid-column:1/-1}
     }
@@ -194,6 +200,12 @@
             <p>At Brightnest Daycare we believe every child deserves a safe, loving, and enriching environment to learn and grow. We provide structured activities that foster independence, early literacy, social skills, and creative thinking.</p>
           </div>
         </div>
+        <dl class="facts">
+          <div><dt>Ages</dt><dd>Birth through 13</dd></div>
+          <div><dt>Small group</dt><dd>Up to 6 children</dd></div>
+          <div><dt>Languages</dt><dd>English and Somali</dd></div>
+          <div><dt>Licensed in-home care</dt><dd>WA PL-85349</dd></div>
+        </dl>
         <ul class="benefits">
           <li><h3>Safe and nurturing</h3><p>Licensed staff and a secure facility.</p></li>
           <li><h3>Experienced staff</h3><p>Qualified caregivers who love children and prioritize well-being.</p></li>
@@ -230,6 +242,17 @@
           <h3>Why daycare matters</h3>
           <p>Daycare supports early development through socialization, structured activities, and routines that prepare children emotionally and academically for school.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="band" id="reviews">
+      <div class="wrap">
+        <h2>What parents say</h2>
+        <div class="quotes">
+          <blockquote>“The environment is clean and safe, and I always feel my kids are well cared for.”</blockquote>
+          <blockquote>“Eats well and has tons of fun!”</blockquote>
+        </div>
+        <p>From our reviews on <a href="https://www.google.com/maps/search/?api=1&amp;query=BrightNEST+Daycare%2C+21230+SE+271st+Pl%2C+Maple+Valley%2C+WA+98038" target="_blank" rel="noopener">Google</a>.</p>
       </div>
     </section>
 
